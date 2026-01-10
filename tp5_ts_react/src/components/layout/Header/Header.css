@@ -1,0 +1,111 @@
+header {
+  background-color: var(--primary-color);
+  color: white;
+  padding: var(--spacing);
+  box-shadow: var(--shadow);
+  text-align: center;
+  font-family: var(--font-main);
+  position: relative;
+}
+
+
+header h1 {
+  font-size: var(--font-size-title);
+  margin-bottom: 0.5rem;
+}
+
+
+header p {
+  font-weight: 500;
+}
+
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 0.5rem;
+  padding: 0;
+}
+
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: text-decoration 0.2s;
+}
+
+
+nav a[aria-current="page"] {
+  font-weight: bold;
+  text-decoration: underline;
+  color: var(--accent-color);
+}
+
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+
+/* Bouton menu dans le header */
+
+.sidebar-toggle {
+  background: var(--primary-color);
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #fff;
+  transition: background-color 0.3s ease;
+  position: absolute;
+  left: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1100;
+  padding: 0.5rem 0.8rem;
+  border-radius: var(--radius);
+}
+
+.sidebar-toggle:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+
+/* Mode Sombre/clair */
+.theme-btn {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  border: 1px solid white;
+  padding: 0.5rem;
+  cursor: pointer;
+  font-size: 0.9rem;
+  width: auto;
+  border-radius: var(--radius);
+  transition: background 0.2s;
+}
+
+.theme-btn:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+
+body.dark-mode header {
+  background-color: #0d47a1;
+}
+
+
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .sidebar-toggle {
+    font-size: 1.6rem;
+  }
+}

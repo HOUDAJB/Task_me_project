@@ -1,0 +1,32 @@
+
+.back-to-top {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  background: var(--primary-color);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius);
+  padding: 0.7rem 1.5rem;
+  font-size: 1.1rem;
+  cursor: pointer;
+  box-shadow: var(--shadow);
+  z-index: 2000;
+  font-weight: bold;
+  text-align: center;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.back-to-top:hover {
+  background: #1f6ec2;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .back-to-top {
+    right: 1rem;
+    bottom: 1rem;
+    font-size: 1rem;
+    padding: 0.5rem 1rem;
+  }
+}
